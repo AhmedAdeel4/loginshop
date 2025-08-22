@@ -2,7 +2,7 @@
   "name": "loginshop",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://AhmedAdeel4.github.io/loginshop",
+  "homepage": "https://AhmedAdeel4.github.io/loginCheck",
   "dependencies": {
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^13.4.0",

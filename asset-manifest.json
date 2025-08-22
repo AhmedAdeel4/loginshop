@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/loginshop/static/css/main.926dff11.css",
+    "main.js": "/loginshop/static/js/main.bc923680.js",
+    "static/media/shopping-cart.png": "/loginshop/static/media/shopping-cart.15b227ecf0031adae626.png",
+    "index.html": "/loginshop/index.html",
+    "main.926dff11.css.map": "/loginshop/static/css/main.926dff11.css.map",
+    "main.bc923680.js.map": "/loginshop/static/js/main.bc923680.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.926dff11.css",
+    "static/js/main.bc923680.js"
+  ]
+}

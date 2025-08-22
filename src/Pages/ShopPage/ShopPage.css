@@ -1,0 +1,13 @@
+.ShopPage {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-content: center;
+        justify-content: center;
+        align-items: center;
+        gap: 3rem;
+        padding: 5rem;
+
+    }
+
+   

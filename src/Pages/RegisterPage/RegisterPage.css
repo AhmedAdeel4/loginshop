@@ -1,0 +1,49 @@
+.RegisterPage {
+    color: white;
+    background-color: #121218;
+    height: 93.2vh;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+}
+.name,.email,.password,.cpassword {
+    position: relative;
+    left: -12rem;
+}
+.inname,.inemail,.inpassword,.incpassword {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 2rem;
+}
+
+#field {
+    width: 30rem;
+    font-size: 1.5rem;
+    margin: 1rem 2rem;
+}
+
+span {
+    color: rgb(218, 86, 69);  
+    text-shadow: 2px 2px 30px red;
+    font-size: 1.8rem;
+    position: absolute;
+    right: -400px;
+    bottom: 22px;
+}
+
+#btn-login {
+    font-size: 1.5rem;
+    padding: 1rem;
+    border-radius: 1rem 0 ;
+    background-color: #2227362c;
+    box-shadow: 1px 1px 20px;
+    color: rgba(0, 255, 255, 0.466);
+    border: 0;
+    margin:2rem ;
+    width: 53rem;
+}
